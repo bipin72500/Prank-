@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #07040d;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Subtle WhatsApp-style dark purple wallpaper pattern */
+.wa-chat-bg {
+  background-color: #090412;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(126, 34, 206, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(192, 38, 211, 0.10) 0%, transparent 45%),
+    radial-gradient(rgba(168, 85, 247, 0.08) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 22px 22px;
+}
+
+/* Pure CSS lightweight animations (zero heavy animation libraries) */
+@keyframes floatGift {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-1.5deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(1.5deg);
+  }
+}
+
+@keyframes lidBounce {
+  0%,
+  80%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  86% {
+    transform: translateY(-7px) rotate(-3deg);
+  }
+  92% {
+    transform: translateY(-2px) rotate(2deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.95);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes bubbleIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes reactionPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes typingDot {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+@keyframes penaltySlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.96);
+  }
+  12%,
+  85% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.96);
+  }
+}
+
+.animate-float-gift {
+  animation: floatGift 3.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-lid-bounce {
+  animation: lidBounce 3.2s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+.animate-bubble-in {
+  animation: bubbleIn 0.22s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-reaction-pop {
+  animation: reactionPop 0.28s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.animate-typing-dot {
+  animation: typingDot 1.15s ease-in-out infinite;
+}
+
+.animate-penalty-toast {
+  animation: penaltySlide 2.8s ease forwards;
+}
+
+/* Clean dark scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(168, 85, 247, 0.28);
+  border-radius: 9999px;
+}
