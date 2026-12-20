@@ -115,6 +115,37 @@ body {
   }
 }
 
+@keyframes xrayScan {
+  0% {
+    transform: translateY(-45%);
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(45%);
+    opacity: 0.25;
+  }
+}
+
+@keyframes glitchFlash {
+  0%,
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    opacity: 0.75;
+    transform: translateX(-3px);
+  }
+  40%,
+  80% {
+    transform: translateX(3px);
+  }
+}
+
 .animate-float-gift {
   animation: floatGift 3.2s ease-in-out infinite;
   will-change: transform;
@@ -143,6 +174,14 @@ body {
 
 .animate-penalty-toast {
   animation: penaltySlide 2.8s ease forwards;
+}
+
+.animate-xray-scan {
+  animation: xrayScan 1.15s ease-in-out infinite alternate;
+}
+
+.animate-glitch-flash {
+  animation: glitchFlash 0.18s steps(2, end) 5;
 }
 
 /* Clean dark scrollbar */

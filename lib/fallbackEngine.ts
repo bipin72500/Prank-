@@ -147,7 +147,7 @@ export function generateFallbackRoast(
     scoreAction = "penalty";
     penaltyReason = "Mummy card warning -1";
   }
-  // 7. Blaming Bhai / "tu" counter-attack
+  // 7. Blaming Bipin / "tu" counter-attack
   else if (/(tu khud|tujhe|tera|teri|bhai tu|tu bhi|jal mat|jealous)/.test(lower)) {
     reactionEmoji = "🔥";
     roastBubble = pickOne([
@@ -172,7 +172,7 @@ export function generateFallbackRoast(
     reactionEmoji = pickOne(["💀", "😂", "🤨", "🔥", "🤡"]);
     const snippet = raw.length > 26 ? `${raw.slice(0, 26)}...` : raw;
     roastBubble = pickOne([
-      `"${snippet}" — bhai ye kya logic tha? Overacting ke 100 number. 💀`,
+      `"${snippet}" — Bipin ye kya logic tha? Overacting ke 100 number. 💀`,
       `Wah ${sisterName}, "${snippet}" bolke khud ko lawyer samajh rahi hai kya? 😂`,
       `Itna confidence "${snippet}" bolne mein... mujhe bhi chahiye ye delusion. 💀`,
       `Achha "${snippet}"? Theek hai, screenshot le liya maine, mummy ko dikhaunga. 😂`,
@@ -249,6 +249,6 @@ export function generateFallbackSummary(
     officialTitle: pickOne(titles),
     biggestExcuse: `"${clip(excuseCandidate)}"`,
     bestComeback: `"${clip(longestLine)}"`,
-    finalVerdict: `${sisterName} ne poori koshish ki bhai ko harane ki, par roast department unbeaten raha.${penaltyNote} Kal phir aana, next round pending hai! 😂`,
+    finalVerdict: `${sisterName} ne poori koshish ki Bipin ko harane ki, par roast department unbeaten raha.${penaltyNote} Kal phir aana, next round pending hai! 😂`,
   };
 }

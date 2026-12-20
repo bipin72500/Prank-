@@ -50,9 +50,9 @@ export default function TrophyScreen({
           </h1>
 
           <p className="mt-3 text-sm leading-relaxed text-purple-100/90">
-            Aaj tune bhai se behas karne ki koshish ki. Result:{" "}
+            Aaj tune Bipin se behas karne ki koshish ki. Result:{" "}
             <span className="font-extrabold text-fuchsia-300">
-              Bhai 1 - {sisterName} 0 😂
+              Result: Bipin 1 - {sisterName} 0 😂
             </span>{" "}
             Lekin kal phir milenge. Roasting department kabhi band nahi hota!
           </p>
@@ -60,7 +60,7 @@ export default function TrophyScreen({
           <div className="mt-3 inline-flex items-center gap-2 rounded-full border border-purple-500/25 bg-purple-950/60 px-3 py-1 text-[11px] font-semibold text-purple-200/80">
             <span>Final Rigged Scoreboard:</span>
             <span className="text-purple-100">
-              Bhai {bhaiScore} – {sisterName} {sisterScore}
+              Bipin {bhaiScore} – {sisterName} {sisterScore}
             </span>
           </div>
         </div>
@@ -72,7 +72,7 @@ export default function TrophyScreen({
               Roast Report Card 💀
             </span>
             <span className="rounded-full bg-purple-600/25 px-2 py-0.5 text-[10px] font-semibold text-purple-200">
-              Certified by Bhai
+              Certified by Bipin
             </span>
           </div>
 
@@ -90,7 +90,7 @@ export default function TrophyScreen({
                 />
               </div>
               <p className="text-xs text-purple-200/75">
-                Bhai tera official Roast Report Card sign kar raha hai...
+                Bipin tera official Roast Report Card sign kar raha hai...
               </p>
             </div>
           ) : (
@@ -124,7 +124,7 @@ export default function TrophyScreen({
 
               <div className="rounded-xl bg-purple-950/50 p-3">
                 <dt className="text-[10px] font-bold uppercase tracking-wider text-amber-300">
-                  ⚖️ Bhai&apos;s Final Verdict
+                  ⚖️ Bipin&apos;s Final Verdict
                 </dt>
                 <dd className="mt-0.5 text-sm text-purple-50">
                   {reportCard.finalVerdict}

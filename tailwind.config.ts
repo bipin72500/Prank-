@@ -13,7 +13,7 @@ const config: Config = {
         obsidian: "#07040d",
         midnight: "#110820",
         plum: "#1b0e32",
-        "wa-bhai": "#1d1333",
+        "wa-bipin": "#1d1333",
         "wa-user": "#4c1d95",
       },
       fontFamily: {

@@ -24,7 +24,7 @@ export default function OpeningScreen({
       <div className="relative z-10 flex w-full max-w-sm flex-col items-center">
         {/* Top pill badge */}
         <span className="mb-8 inline-flex items-center gap-1.5 rounded-full border border-purple-500/30 bg-purple-950/60 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-widest text-purple-200/90 backdrop-blur-sm">
-          <span>{sisterName} vs BHAI</span>
+          <span>{sisterName} vs BIPIN</span>
           <span className="text-purple-400">•</span>
           <span>THE ROAST BATTLE 💀</span>
         </span>

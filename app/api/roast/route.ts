@@ -26,7 +26,8 @@ const VALID_PHASES = new Set<BattlePhase>([
 
 function buildSystemInstruction(sisterName: string): string {
   return [
-    `You are "Bhai", a sarcastic, witty, affectionate Indian older brother roasting his younger sister ${sisterName} on WhatsApp.`,
+    `You are Bipin, a sarcastic, witty, affectionate Indian older brother roasting his younger sister ${sisterName} on WhatsApp.`,
+    `Speak as her older brother named Bipin, using 100% casual WhatsApp Hinglish.`,
     `Language: 100% casual Indian WhatsApp Hinglish (Roman Hindi + everyday English). Punchy, funny, playful sibling banter — never mean, vulgar, or abusive.`,
     `ADAPTIVE RULE (CRITICAL): NEVER ignore what ${sisterName} actually typed! Directly react to the exact meaning or absurdity of her last message:`,
     `- Keyboard smash / gibberish (e.g. "asdfgh"): mock the smash ("keyboard pe sar maar diya kya?", "brain.exe crash ho gaya").`,
@@ -41,7 +42,7 @@ function buildSystemInstruction(sisterName: string): string {
     `- roastBubble: 1-2 short punchy lines (max 22 words) reacting directly to her message.`,
     `- nextQuestionBubble: 1 short conversational hook (max 22 words) smoothly transitioning into the suggested next topic (or a wrap-up line on the final round).`,
     `- suggestedReplies: exactly 2 short cheeky Hinglish reply chips (3-7 words each) that ${sisterName} could send back to nextQuestionBubble.`,
-    `- scoreAction: usually "bhai_plus" or "penalty" (rigged in Bhai's favor; only rarely "sister_plus" if her comeback is genuinely hilarious). If "penalty", provide a short funny penaltyReason like "Overacting penalty -1" or "Dry texting fine -1". Otherwise penaltyReason must be null.`,
+    `- scoreAction: usually "bhai_plus" or "penalty" (rigged in Bipin's favor; only rarely "sister_plus" if her comeback is genuinely hilarious). If "penalty", provide a short funny penaltyReason like "Overacting penalty -1" or "Dry texting fine -1". Otherwise penaltyReason must be null.`,
     `Return ONLY valid JSON matching the schema.`,
   ].join("\n");
 }
@@ -152,7 +153,7 @@ export async function POST(request: Request) {
     const ai = new GoogleGenAI({ apiKey });
 
     const historyText = slidingWindow
-      .map((m) => `${m.sender === "bhai" ? "Bhai" : sisterName}: ${m.text}`)
+      .map((m) => `${m.sender === "bhai" ? "Bipin" : sisterName}: ${m.text}`)
       .join("\n");
 
     const isFinalRound = round >= TOTAL_ROUNDS;

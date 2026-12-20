@@ -33,18 +33,18 @@ export interface KillerOpener {
 
 /**
  * EDITABLE INSIDE JOKES:
- * Add, remove, or edit lines here anytime! Bhai will casually weave 1-2 of these
+ * Add, remove, or edit lines here anytime! Bipin will casually weave 1-2 of these
  * into mid/late rounds without forcing a rigid script.
  */
 export const insideJokes: string[] = [
   "Raat 2 baje 'bas 5 minute aur phone' bolke subah 11 baje uthna",
   "Mummy ke saamne 0.2 seconds mein saint ban jaana",
-  "Bhai ka charger chura ke bolna 'mera wala kharab tha'",
+  "Bipin ka charger chura ke bolna 'mera wala kharab tha'",
   "Online shopping cart mein 47 items aur bolna 'bas window shopping kar rahi hoon'",
   "Khud galti karke full confidence se bolna 'tune mujhe confuse kiya'",
   "Ek glass paani laane bola toh sudden leg pain shuru ho jaana",
   "Har mahine 'kal se gym aur diet pakka' wala fake resolution",
-  "Bhai ka hoodie 'sirf aaj ke liye' bolke permanent kabza kar lena",
+  "Bipin ka hoodie 'sirf aaj ke liye' bolke permanent kabza kar lena",
 ];
 
 /**
@@ -74,7 +74,7 @@ export const KILLER_OPENERS: KillerOpener[] = [
     id: "open-4",
     topicId: "drama-1",
     text: "Welcome to the Roast Court, {NAME} ⚖️ Pehla sawaal: itna attitude free mein milta hai ya EMI pe liya hai?",
-    suggestedReplies: ["Natural talent hai, tu jal mat 💅", "Tujhse toh kam hi hai bhai 😂"],
+    suggestedReplies: ["Natural talent hai, tu jal mat 💅", "Tujhse toh kam hi hai Bipin 😂"],
   },
   {
     id: "open-5",
@@ -104,7 +104,7 @@ export const KILLER_OPENERS: KillerOpener[] = [
 
 /**
  * 28 FLEXIBLE ROAST / BANTER TOPICS across 10 categories & 3 escalating phases.
- * Bhai picks one unused topic per round so topics never repeat across 14 rounds.
+ * Bipin picks one unused topic per round so topics never repeat across 14 rounds.
  */
 export const BANTER_TOPICS: BanterTopic[] = [
   // === WARMUP (Rounds 1-4) ===
@@ -114,7 +114,7 @@ export const BANTER_TOPICS: BanterTopic[] = [
     phase: "warmup",
     promptAngle: "Her royal VIP attitude at home while doing zero chores",
     sampleHook: "Waise ghar mein itna VIP attitude kis baat ka hai jab ek glass paani bhi khud nahi uthaya jaata? 😂",
-    defaultExcuses: ["Main ghar ki princess hoon 👑", "Tu chhota kaam kar sakta hai bhai"],
+    defaultExcuses: ["Main ghar ki princess hoon 👑", "Tu chhota kaam kar sakta hai Bipin"],
   },
   {
     id: "lazy-1",
@@ -129,7 +129,7 @@ export const BANTER_TOPICS: BanterTopic[] = [
     category: "daily_habits",
     phase: "warmup",
     promptAngle: "Scrolling reels for 4 hours then saying 'I have no time'",
-    sampleHook: "4 ghante reels scroll karne ke baad 'mere paas bilkul time nahi hai' kaun bolta hai bhai? 😂",
+    sampleHook: "4 ghante reels scroll karne ke baad 'mere paas bilkul time nahi hai' kaun bolta hai yaar? 😂",
     defaultExcuses: ["Wo research chal rahi thi 😌", "Tu mera screen time kyun ginta hai?"],
   },
   {
@@ -144,7 +144,7 @@ export const BANTER_TOPICS: BanterTopic[] = [
     id: "demand-1",
     category: "demands",
     phase: "warmup",
-    promptAngle: "Ordering food / snacks with Bhai's money and claiming 'bas ek bite lungi'",
+    promptAngle: "Ordering food / snacks with Bipin's money and claiming 'bas ek bite lungi'",
     sampleHook: "'Bas ek bite lungi' bolke mera aadha burger uda jaana — ye kaunsa tax hai? 😂",
     defaultExcuses: ["Sister tax hai, chupchaap de 🍔", "Tujhe sharing nahi aati bas"],
   },
@@ -178,7 +178,7 @@ export const BANTER_TOPICS: BanterTopic[] = [
     phase: "warmup",
     promptAngle: "Asking someone in another room to hand her the remote right next to her",
     sampleHook: "Remote tere haath se 2 inch door hota hai, phir bhi mujhe doosre kamre se kyun bulati hai? 💀",
-    defaultExcuses: ["Teri exercise kara rahi thi 😂", "Bhai kis kaam ka phir?"],
+    defaultExcuses: ["Teri exercise kara rahi thi 😂", "Bipin kis kaam ka phir?"],
   },
 
   // === DRAMA CHECK (Rounds 5-10) ===
@@ -194,23 +194,23 @@ export const BANTER_TOPICS: BanterTopic[] = [
     id: "blame-1",
     category: "blaming_bhai",
     phase: "drama_check",
-    promptAngle: "Blaming Bhai instantly whenever something breaks or goes missing at home",
-    sampleHook: "Ghar mein cup toote ya Wi-Fi band ho, bina soche 'Bhai ne kiya hoga' kaise bol deti hai? 💀",
+    promptAngle: "Blaming Bipin instantly whenever something breaks or goes missing at home",
+    sampleHook: "Ghar mein cup toote ya Wi-Fi band ho, bina soche 'Bipin ne kiya hoga' kaise bol deti hai? 💀",
     defaultExcuses: ["90% time tu hi hota hai 😂", "Suspect #1 hamesha tu hi hai"],
   },
   {
     id: "arg-1",
     category: "arguments",
     phase: "drama_check",
-    promptAngle: "Bringing up a random mistake Bhai made in 2019 when losing an argument today",
+    promptAngle: "Bringing up a random mistake Bipin made in 2019 when losing an argument today",
     sampleHook: "Jab aaj ke argument mein haarne lagti hai toh 2019 ki purani file kyun khol leti hai? 📁😂",
-    defaultExcuses: ["Meri memory sharp hai 🧠", "History repeat hoti hai bhai"],
+    defaultExcuses: ["Meri memory sharp hai 🧠", "History repeat hoti hai Bipin"],
   },
   {
     id: "demand-2",
     category: "demands",
     phase: "drama_check",
-    promptAngle: "Stealing Bhai's oversized hoodies/t-shirts and calling them 'ours'",
+    promptAngle: "Stealing Bipin's oversized hoodies/t-shirts and calling them 'ours'",
     sampleHook: "Mere cupboard ke aadhe hoodies tere paas hain — rent kab degi madam? 👕💀",
     defaultExcuses: ["Mujhpe zyada achhe lagte hain 💅", "Sharing is caring, bhool gaya?"],
   },
@@ -226,7 +226,7 @@ export const BANTER_TOPICS: BanterTopic[] = [
     id: "innocent-2",
     category: "innocent_acting",
     phase: "drama_check",
-    promptAngle: "Switching voice to ultra-sweet 'Mummy dekho na' the second Bhai roasts back",
+    promptAngle: "Switching voice to ultra-sweet 'Mummy dekho na' the second Bipin roasts back",
     sampleHook: "Mummy ke aate hi teri awaaz 3 octave sweet kaise ho jaati hai? Auto-tune laga rakha hai kya? 🎤💀",
     defaultExcuses: ["Main mummy ki favourite hoon 😇", "Tujhe toh sirf chugli dikhti hai"],
   },
@@ -250,7 +250,7 @@ export const BANTER_TOPICS: BanterTopic[] = [
     id: "att-2",
     category: "attitude",
     phase: "drama_check",
-    promptAngle: "Replying 'hmm' or leaving on seen when Bhai asks for a tiny favor",
+    promptAngle: "Replying 'hmm' or leaving on seen when Bipin asks for a tiny favor",
     sampleHook: "Khud ko kaam ho toh 10 missed calls, mera message aaye toh 3 ghante seen-zone. Waah re CEO! 💼😂",
     defaultExcuses: ["Busy rehti hoon, teri tarah free nahi 💅", "Notification nahi aaya tha"],
   },
@@ -268,7 +268,7 @@ export const BANTER_TOPICS: BanterTopic[] = [
     phase: "drama_check",
     promptAngle: "Forgetting her own stuff and saying 'tune yaad kyun nahi dilaya'",
     sampleHook: "Khud apna samaan bhool jaati hai aur phir mujhe bolti hai 'tune yaad kyun nahi dilaya'. Main tera Google Calendar hoon? 📅😂",
-    defaultExcuses: ["Bada bhai hai, itna toh banta hai 🙄", "Tera dimaag free pada hai use kar"],
+    defaultExcuses: ["Bipin bada bhai hai, itna toh banta hai 🙄", "Tera dimaag free pada hai use kar"],
   },
 
   // === SAVAGE FINALE (Rounds 11-14) ===
@@ -277,7 +277,7 @@ export const BANTER_TOPICS: BanterTopic[] = [
     category: "drama",
     phase: "savage_finale",
     promptAngle: "Threatening to complain to Mummy whenever losing a roast battle",
-    sampleHook: "Ab sach bol — kitni baar mann kiya abhi tak mummy ko bolne ka ki bhai pareshaan kar raha hai? 😂",
+    sampleHook: "Ab sach bol — kitni baar mann kiya abhi tak mummy ko bolne ka ki Bipin pareshaan kar raha hai? 😂",
     defaultExcuses: ["Mummy ko batane ki zaroorat nahi, main kaafi hoon 🔥", "Abhi bulaun kya mummy ko? 👀"],
   },
   {
@@ -316,7 +316,7 @@ export const BANTER_TOPICS: BanterTopic[] = [
     id: "innocent-3",
     category: "innocent_acting",
     phase: "savage_finale",
-    promptAngle: "Claiming she never fights with Bhai when she literally starts 99% of sibling wars",
+    promptAngle: "Claiming she never fights with Bipin when she literally starts 99% of sibling wars",
     sampleHook: "Last chance to confess: iss ghar mein 99% fights tu start karti hai ya abhi bhi innocent card khelegi? ⚖️💀",
     defaultExcuses: ["Main toh shaanti ki devi hoon 😇", "100% teri wajah se hoti hain"],
   },
@@ -332,9 +332,9 @@ export const BANTER_TOPICS: BanterTopic[] = [
     id: "mood-3",
     category: "mood_swings",
     phase: "savage_finale",
-    promptAngle: "Final boss question: admitting Bhai is funnier and unbeatable in roasts",
-    sampleHook: "Final verdict se pehle maan le: roast battle mein bhai ko harana tere syllabus ke bahar hai. Haan ya haan? 🏆💀",
-    defaultExcuses: ["Sapne dekhna band kar bhai 😂", "Scoreboard rigged hai, warna main jeet ti!"],
+    promptAngle: "Final boss question: admitting Bipin is funnier and unbeatable in roasts",
+    sampleHook: "Final verdict se pehle maan le: roast battle mein Bipin ko harana tere syllabus ke bahar hai. Haan ya haan? 🏆💀",
+    defaultExcuses: ["Sapne dekhna band kar Bipin 😂", "Scoreboard rigged hai, warna main jeet ti!"],
   },
 ];
 

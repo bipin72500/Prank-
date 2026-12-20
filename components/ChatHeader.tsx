@@ -30,7 +30,7 @@ export default function ChatHeader({
       {/* WhatsApp-style top bar */}
       <div className="mx-auto flex max-w-xl items-center justify-between px-3.5 py-2.5">
         <div className="flex items-center gap-3">
-          {/* Bhai avatar */}
+          {/* Bipin avatar */}
           <div className="relative flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-br from-purple-600 to-fuchsia-700 text-lg shadow-inner ring-2 ring-purple-400/30">
             <span>😎</span>
             <span
@@ -41,7 +41,7 @@ export default function ChatHeader({
 
           <div className="leading-tight">
             <div className="flex items-center gap-1.5">
-              <h2 className="text-sm font-bold text-white">Bhai 💀</h2>
+              <h2 className="text-sm font-bold text-white">Bipin 💀</h2>
               <span className="rounded-full bg-purple-500/20 px-2 py-0.5 text-[10px] font-semibold text-purple-200">
                 R{displayRound}/{TOTAL_ROUNDS}
               </span>
@@ -76,7 +76,7 @@ export default function ChatHeader({
               Score
             </span>
             <span className="rounded-md bg-purple-600/25 px-2 py-0.5 text-purple-100">
-              Bhai {bhaiScore}
+              Bipin {bhaiScore}
             </span>
             <span className="text-purple-400/70">vs</span>
             <span className="rounded-md bg-fuchsia-950/70 px-2 py-0.5 text-fuchsia-200">

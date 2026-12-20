@@ -2,9 +2,9 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "BONI vs BHAI — THE ROAST BATTLE 💀",
+  title: "BONI vs BIPIN — THE ROAST BATTLE 💀",
   description:
-    "Aaj teri aur meri baat hogi... lekin iss baar jawab dena padega! Interactive Hinglish sibling roast battle.",
+    "Bipin is ready to roast BONI in an interactive Hinglish sibling battle.",
 };
 
 export const viewport: Viewport = {

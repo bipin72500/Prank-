@@ -1,8 +1,8 @@
 export type BattlePhase = "warmup" | "drama_check" | "savage_finale";
 
-export type ScreenMode = "opening" | "chat" | "trophy";
+export type ScreenMode = "opening" | "chat" | "treaty" | "trophy";
 
-export type MessageSender = "bhai" | "sister" | "system";
+export type MessageSender = "bhai" | "sister" | "system" | "mummy";
 
 export type DeliveryStatus = "sent" | "delivered" | "read";
 
@@ -78,4 +78,13 @@ export interface PersistedBattleState {
   penalties: string[];
   reportCard: RoastReportCard | null;
   muted: boolean;
+  typingStalkerTriggered?: boolean;
+  backspaceStalkerTriggered?: boolean;
+  attitudeScannerTriggered?: boolean;
+  attitudeScannerRevealed?: boolean;
+  glitchTriggered?: boolean;
+  glitchActive?: boolean;
+  typingHijackTriggered?: boolean;
+  mummyAmbushTriggered?: boolean;
+  treatyDisagreeCount?: number;
 }

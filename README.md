@@ -1,6 +1,6 @@
-# BONI vs BHAI — THE ROAST BATTLE 💀
+# BONI vs BIPIN — THE ROAST BATTLE 💀
 
-Lightweight, mobile-first Next.js (App Router) + TypeScript + Tailwind CSS web app where an AI Indian older brother (**Bhai**) roasts his sister in adaptive casual WhatsApp Hinglish across 14 escalating rounds.
+Lightweight, mobile-first Next.js (App Router) + TypeScript + Tailwind CSS web app where Bipin, a sarcastic Indian older brother, roasts his sister in casual WhatsApp Hinglish across 14 escalating rounds.
 
 ## Quick Start
 
@@ -26,7 +26,7 @@ Edit `config/boniLore.ts`:
 
 ## Architecture
 
-- **Frontend**: Pure CSS animations (`app/globals.css`), dark purple/black WhatsApp-style chat UI (`components/`), Web Audio API pop sounds (`lib/sound.ts`), `localStorage` auto-save, rigged live scoreboard, Round 7 fake deleted-message gag, toggleable `"Excuse chahiye? 💡"` reply chips, and HTML5 Canvas PNG export (`lib/reportCardCanvas.ts`).
+- **Frontend**: Pure CSS animations (`app/globals.css`), dark purple/black WhatsApp-style chat UI (`components/`), Web Audio API pop sounds (`lib/sound.ts`), `localStorage` auto-save, rigged live scoreboard, Round 7 fake deleted-message gag, six one-time prank mechanics, toggleable `"Excuse chahiye? 💡"` reply chips, and HTML5 Canvas PNG export (`lib/reportCardCanvas.ts`).
 - **Backend**:
   - `app/api/roast/route.ts`: Uses `gemini-2.5-flash` via `@google/genai` with a 10-message sliding window, `maxOutputTokens: 200`, `thinkingBudget: 0`, strict JSON schema, and automatic fallback to `lib/fallbackEngine.ts`.
-  - `app/api/summary/route.ts`: Builds the end-of-battle Roast Report Card (`Official Title`, `Biggest Excuse`, `Best Comeback`, `Bhai's Final Verdict`) from the transcript.
+  - `app/api/summary/route.ts`: Uses `gemini-2.5-flash` to generate the end-of-battle Roast Report Card, with a local fallback (`Official Title`, `Biggest Excuse`, `Best Comeback`, `Bipin's Final Verdict`).

@@ -108,12 +108,12 @@ export function downloadRoastReportCard(params: {
 
   ctx.fillStyle = "#c084fc";
   ctx.font = "700 24px system-ui, -apple-system, sans-serif";
-  ctx.fillText("OFFICIAL RESULT: BHAI 1 - " + sisterName + " 0 😂", width / 2, 302);
+  ctx.fillText("OFFICIAL RESULT: BIPIN 1 - " + sisterName + " 0 😂", width / 2, 302);
 
   ctx.fillStyle = "#a1a1aa";
   ctx.font = "500 20px system-ui, -apple-system, sans-serif";
   ctx.fillText(
-    `Live Rigged Scoreboard: Bhai ${bhaiScore}  •  ${sisterName} ${sisterScore}`,
+    `Live Rigged Scoreboard: Bipin ${bhaiScore}  •  ${sisterName} ${sisterScore}`,
     width / 2,
     334
   );
@@ -123,7 +123,7 @@ export function downloadRoastReportCard(params: {
     { label: "🏅 OFFICIAL TITLE", value: reportCard.officialTitle, accent: "#f0abfc" },
     { label: "🎭 BIGGEST EXCUSE", value: reportCard.biggestExcuse, accent: "#c4b5fd" },
     { label: "🔥 BEST COMEBACK", value: reportCard.bestComeback, accent: "#93c5fd" },
-    { label: "⚖️ BHAI'S FINAL VERDICT", value: reportCard.finalVerdict, accent: "#fde047" },
+    { label: "⚖️ BIPIN'S FINAL VERDICT", value: reportCard.finalVerdict, accent: "#fde047" },
   ];
 
   let y = 392;
@@ -169,14 +169,14 @@ export function downloadRoastReportCard(params: {
   ctx.fillStyle = "#71717a";
   ctx.font = "600 18px system-ui, -apple-system, sans-serif";
   ctx.fillText(
-    `${sisterName} vs BHAI — THE ROAST BATTLE 💀`,
+    `${sisterName} vs BIPIN — THE ROAST BATTLE 💀`,
     width / 2,
     height - 80
   );
 
   // Trigger download
   const link = document.createElement("a");
-  link.download = `${sisterName.toLowerCase()}-vs-bhai-roast-card.png`;
+  link.download = `${sisterName.toLowerCase()}-vs-bipin-roast-card.png`;
   link.href = canvas.toDataURL("image/png");
   link.click();
 }

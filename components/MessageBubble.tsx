@@ -18,6 +18,7 @@ export default function MessageBubble({ message }: MessageBubbleProps) {
   }
 
   const isSister = message.sender === "sister";
+  const isMummy = message.sender === "mummy";
   const isRead = message.status === "read";
 
   return (
@@ -30,7 +31,9 @@ export default function MessageBubble({ message }: MessageBubbleProps) {
         className={`relative max-w-[82%] rounded-2xl px-3.5 py-2 text-[14.5px] leading-snug shadow-md sm:max-w-[75%] ${
           isSister
             ? "rounded-tr-sm bg-gradient-to-br from-purple-700 to-violet-800 text-white"
-            : "rounded-tl-sm border border-purple-500/20 bg-[#1b1130] text-purple-50"
+            : isMummy
+              ? "rounded-tl-sm border border-amber-400/40 bg-amber-950/85 text-amber-50 shadow-amber-950/40"
+              : "rounded-tl-sm border border-purple-500/20 bg-[#1b1130] text-purple-50"
         }`}
       >
         {/* Message body or deleted-message flip */}
@@ -45,7 +48,11 @@ export default function MessageBubble({ message }: MessageBubbleProps) {
         {/* Timestamp & WhatsApp double ticks */}
         <div
           className={`mt-1 flex items-center justify-end gap-1 text-[10px] ${
-            isSister ? "text-purple-200/75" : "text-purple-300/55"
+            isSister
+              ? "text-purple-200/75"
+              : isMummy
+                ? "text-amber-200/65"
+                : "text-purple-300/55"
           }`}
         >
           <span>{message.timestamp}</span>
@@ -61,10 +68,10 @@ export default function MessageBubble({ message }: MessageBubbleProps) {
           )}
         </div>
 
-        {/* Bhai emoji reaction badge */}
+        {/* Bipin emoji reaction badge */}
         {message.reactionEmoji && (
           <span
-            aria-label={`Bhai reacted with ${message.reactionEmoji}`}
+            aria-label={`Bipin reacted with ${message.reactionEmoji}`}
             className="animate-reaction-pop absolute -bottom-3 left-2.5 flex h-6 min-w-6 items-center justify-center rounded-full border border-purple-400/35 bg-[#140a24] px-1.5 text-xs shadow-md"
           >
             {message.reactionEmoji}
