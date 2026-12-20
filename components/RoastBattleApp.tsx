@@ -294,6 +294,7 @@ export default function RoastBattleApp() {
             category: nextTopic.category,
             promptAngle: nextTopic.promptAngle,
             sampleHook: nextTopic.sampleHook,
+            defaultExcuses: nextTopic.defaultExcuses,
           }
         : null,
       insideJokeHint,

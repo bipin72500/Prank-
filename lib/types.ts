@@ -34,6 +34,7 @@ export interface RoastRequestPayload {
     category: string;
     promptAngle: string;
     sampleHook: string;
+    defaultExcuses?: [string, string];
   } | null;
   insideJokeHint: string | null;
 }
